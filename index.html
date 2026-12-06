@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ready Kit — Workplace &amp; Business Resources</title>
+  <meta name="description" content="Ready-made workplace resources for Australian businesses. Multilingual safety toolbox talks, compliance tools, and training materials.">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:  #1B3D6F;
+      --amber: #E8A838;
+      --body:  #333333;
+      --grey:  #F5F5F5;
+      --white: #FFFFFF;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--body);
+      line-height: 1.6;
+    }
+
+    /* ── Header ──────────────────────────────────────────────── */
+    header {
+      background: var(--navy);
+      padding: 18px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+    }
+
+    .logo-row svg {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+    }
+
+    .wordmark {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+
+    .wordmark-ready {
+      font-family: "Arial Black", Arial, Helvetica, sans-serif;
+      font-weight: 900;
+      font-size: 22px;
+      color: var(--white);
+      letter-spacing: 2px;
+    }
+
+    .wordmark-kit {
+      font-size: 11px;
+      color: var(--amber);
+      letter-spacing: 6px;
+      margin-top: 2px;
+    }
+
+    .nav-cta {
+      display: inline-block;
+      background: var(--amber);
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 14px;
+      padding: 10px 22px;
+      border-radius: 4px;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: opacity 0.15s;
+    }
+
+    .nav-cta:hover { opacity: 0.85; }
+
+    /* ── Hero ────────────────────────────────────────────────── */
+    .hero {
+      background: var(--navy);
+      color: var(--white);
+      text-align: center;
+      padding: 80px 24px 72px;
+    }
+
+    .hero h1 {
+      font-family: "Arial Black", Arial, Helvetica, sans-serif;
+      font-size: clamp(28px, 5vw, 48px);
+      font-weight: 900;
+      max-width: 760px;
+      margin: 0 auto 20px;
+      line-height: 1.2;
+    }
+
+    .hero h1 span { color: var(--amber); }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 580px;
+      margin: 0 auto 36px;
+      opacity: 0.88;
+    }
+
+    .hero-btn {
+      display: inline-block;
+      background: var(--amber);
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 16px;
+      padding: 15px 36px;
+      border-radius: 4px;
+      text-decoration: none;
+      transition: opacity 0.15s;
+    }
+
+    .hero-btn:hover { opacity: 0.85; }
+
+    /* ── Divider strip ───────────────────────────────────────── */
+    .strip {
+      height: 5px;
+      background: var(--amber);
+    }
+
+    /* ── Products ────────────────────────────────────────────── */
+    .products {
+      background: var(--white);
+      padding: 72px 24px;
+      text-align: center;
+    }
+
+    .products h2 {
+      font-family: "Arial Black", Arial, Helvetica, sans-serif;
+      font-size: 28px;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .products .section-sub {
+      font-size: 16px;
+      color: #666;
+      margin-bottom: 48px;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px;
+      justify-content: center;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: var(--white);
+      border: 2px solid #E0E0E0;
+      border-top: 4px solid var(--navy);
+      border-radius: 6px;
+      padding: 32px 28px;
+      width: 280px;
+      text-align: left;
+      position: relative;
+    }
+
+    .card-badge {
+      display: inline-block;
+      background: var(--amber);
+      color: var(--navy);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 3px;
+      margin-bottom: 14px;
+      letter-spacing: 1px;
+    }
+
+    .card h3 {
+      font-family: "Arial Black", Arial, Helvetica, sans-serif;
+      font-size: 18px;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+
+    .card ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .card ul li {
+      font-size: 13px;
+      color: #555;
+      padding: 4px 0;
+      padding-left: 18px;
+      position: relative;
+    }
+
+    .card ul li::before {
+      content: "✓";
+      color: var(--amber);
+      font-weight: 700;
+      position: absolute;
+      left: 0;
+    }
+
+    .coming-soon-label {
+      display: inline-block;
+      margin-top: 20px;
+      font-size: 12px;
+      color: #888;
+      border: 1px solid #ddd;
+      padding: 4px 10px;
+      border-radius: 3px;
+    }
+
+    /* ── Why Ready Kit ───────────────────────────────────────── */
+    .why {
+      background: var(--grey);
+      padding: 72px 24px;
+      text-align: center;
+    }
+
+    .why h2 {
+      font-family: "Arial Black", Arial, Helvetica, sans-serif;
+      font-size: 28px;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .why .section-sub {
+      font-size: 16px;
+      color: #666;
+      margin-bottom: 48px;
+    }
+
+    .pillars {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 32px;
+      justify-content: center;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .pillar {
+      width: 240px;
+      text-align: center;
+    }
+
+    .pillar-icon {
+      width: 56px;
+      height: 56px;
+      background: var(--navy);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+    }
+
+    .pillar-icon svg {
+      width: 28px;
+      height: 28px;
+      fill: none;
+      stroke: var(--white);
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .pillar h3 {
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .pillar p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    /* ── About ───────────────────────────────────────────────── */
+    .about {
+      background: var(--white);
+      padding: 72px 24px;
+      text-align: center;
+    }
+
+    .about-inner {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .about h2 {
+      font-family: "Arial Black", Arial, Helvetica, sans-serif;
+      font-size: 26px;
+      color: var(--navy);
+      margin-bottom: 18px;
+    }
+
+    .about p {
+      font-size: 16px;
+      color: #555;
+      line-height: 1.7;
+      margin-bottom: 14px;
+    }
+
+    .abn-badge {
+      display: inline-block;
+      margin-top: 10px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 8px 18px;
+      font-size: 13px;
+      color: #888;
+    }
+
+    /* ── Contact ─────────────────────────────────────────────── */
+    .contact {
+      background: var(--navy);
+      color: var(--white);
+      padding: 72px 24px;
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-family: "Arial Black", Arial, Helvetica, sans-serif;
+      font-size: 28px;
+      margin-bottom: 12px;
+    }
+
+    .contact p {
+      font-size: 16px;
+      opacity: 0.85;
+      max-width: 500px;
+      margin: 0 auto 32px;
+    }
+
+    .contact a.email-link {
+      display: inline-block;
+      background: var(--amber);
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 16px;
+      padding: 15px 36px;
+      border-radius: 4px;
+      text-decoration: none;
+      transition: opacity 0.15s;
+    }
+
+    .contact a.email-link:hover { opacity: 0.85; }
+
+    /* ── Footer ──────────────────────────────────────────────── */
+    footer {
+      background: #12284A;
+      color: #aaa;
+      text-align: center;
+      padding: 24px 24px;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    footer a {
+      color: #aaa;
+      text-decoration: none;
+    }
+
+    footer a:hover { color: var(--amber); }
+
+    /* ── Responsive ──────────────────────────────────────────── */
+    @media (max-width: 600px) {
+      header { padding: 14px 20px; }
+      .wordmark-ready { font-size: 18px; }
+      .nav-cta { font-size: 13px; padding: 8px 16px; }
+      .hero { padding: 60px 20px 56px; }
+      .card { width: 100%; max-width: 400px; }
+      .pillar { width: 100%; max-width: 320px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── Header ──────────────────────────────────────────────────── -->
+<header>
+  <a class="logo-row" href="#">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+      <rect width="400" height="400" rx="72" fill="#1B3D6F"/>
+      <rect x="112" y="90" width="176" height="150" rx="10" fill="none" stroke="white" stroke-width="14"/>
+      <line x1="112" y1="142" x2="288" y2="142" stroke="white" stroke-width="14"/>
+      <line x1="200" y1="90" x2="200" y2="240" stroke="white" stroke-width="14"/>
+      <line x1="112" y1="116" x2="288" y2="116" stroke="white" stroke-width="14"/>
+      <circle cx="284" cy="250" r="38" fill="#E8A838"/>
+      <polyline points="268,250 279,263 302,235" stroke="white" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="200" y="332" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="52" fill="white" text-anchor="middle" letter-spacing="3">READY</text>
+      <text x="200" y="376" font-family="Arial, sans-serif" font-weight="400" font-size="22" fill="#E8A838" text-anchor="middle" letter-spacing="10">KIT</text>
+    </svg>
+    <div class="wordmark">
+      <span class="wordmark-ready">READY</span>
+      <span class="wordmark-kit">K I T</span>
+    </div>
+  </a>
+  <a class="nav-cta" href="mailto:sujan@readykit.com.au">Get in touch</a>
+</header>
+
+<!-- ── Hero ────────────────────────────────────────────────────── -->
+<section class="hero">
+  <h1>Workplace resources,<br><span>ready when you need them.</span></h1>
+  <p>Ready-made safety talks, compliance tools, and training materials for Australian businesses — available in multiple languages.</p>
+  <a class="hero-btn" href="#products">See what's coming</a>
+</section>
+<div class="strip"></div>
+
+<!-- ── Products ────────────────────────────────────────────────── -->
+<section class="products" id="products">
+  <h2>What we're building</h2>
+  <p class="section-sub">Practical resources designed for real workplaces, not compliance departments.</p>
+  <div class="cards">
+
+    <div class="card">
+      <span class="card-badge">IDEA 1</span>
+      <h3>Safety Toolbox Talks</h3>
+      <p>Short, plain-language safety briefings your workers can actually follow — available in five languages.</p>
+      <ul>
+        <li>English, Vietnamese, Chinese, Arabic &amp; Nepali</li>
+        <li>Print-ready poster + sign-off sheet</li>
+        <li>Audio version for low-literacy workers</li>
+        <li>Covers cleaning chemicals, manual handling, and more</li>
+      </ul>
+      <span class="coming-soon-label">Available soon</span>
+    </div>
+
+    <div class="card">
+      <span class="card-badge">IDEA 2</span>
+      <h3>BAS Document Chaser</h3>
+      <p>Automated Google Sheets tool that reminds clients to submit their BAS documents on time — no manual follow-up needed.</p>
+      <ul>
+        <li>Works inside Google Sheets</li>
+        <li>Automatic 3-step email sequence</li>
+        <li>Full send log for your records</li>
+        <li>Setup takes under 10 minutes</li>
+      </ul>
+      <span class="coming-soon-label">In development</span>
+    </div>
+
+    <div class="card">
+      <span class="card-badge">MORE</span>
+      <h3>More resources coming</h3>
+      <p>Practice quiz packs for professional certifications, and VCAA-aligned lesson resources for Victorian teachers.</p>
+      <ul>
+        <li>Exam prep quiz packs</li>
+        <li>VCAA lesson resource packs</li>
+        <li>Always original, never reproduced</li>
+      </ul>
+      <span class="coming-soon-label">Planned</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── Why Ready Kit ────────────────────────────────────────────── -->
+<section class="why">
+  <h2>Why Ready Kit?</h2>
+  <p class="section-sub">The gap between "legally required" and "actually useful" is where we work.</p>
+  <div class="pillars">
+
+    <div class="pillar">
+      <div class="pillar-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><polyline points="2,17 12,22 22,17"/><polyline points="2,12 12,17 22,12"/></svg>
+      </div>
+      <h3>Multiple languages</h3>
+      <p>Australia's workforce is multilingual. Your safety materials should be too.</p>
+    </div>
+
+    <div class="pillar">
+      <div class="pillar-icon">
+        <svg viewBox="0 0 24 24"><polyline points="20,6 9,17 4,12"/></svg>
+      </div>
+      <h3>Source-verified content</h3>
+      <p>Every safety claim traces back to official WorkSafe Victoria and Safe Work Australia guidance.</p>
+    </div>
+
+    <div class="pillar">
+      <div class="pillar-icon">
+        <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      </div>
+      <h3>Print and go</h3>
+      <p>Download a PDF, print it, run the talk. No subscription, no software, no login.</p>
+    </div>
+
+    <div class="pillar">
+      <div class="pillar-icon">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      </div>
+      <h3>Australian-made</h3>
+      <p>Built for Australian compliance requirements, by an Australian business.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── About ────────────────────────────────────────────────────── -->
+<section class="about">
+  <div class="about-inner">
+    <h2>About Ready Kit</h2>
+    <p>Ready Kit is an Australian sole-trader business based in Melbourne, Victoria. We create practical, ready-made resources for workplaces and businesses that need reliable materials fast — without the consulting price tag.</p>
+    <p>All safety content is written against official Australian regulatory sources and reviewed by qualified native speakers before publication.</p>
+    <div class="abn-badge">ABN: 71 393 811 620</div>
+  </div>
+</section>
+
+<!-- ── Contact ──────────────────────────────────────────────────── -->
+<section class="contact" id="contact">
+  <h2>Get in touch</h2>
+  <p>Have a question about a product, want early access, or interested in a custom resource for your workplace?</p>
+  <a class="email-link" href="mailto:sujan@readykit.com.au">sujan@readykit.com.au</a>
+</section>
+
+<!-- ── Footer ──────────────────────────────────────────────────── -->
+<footer>
+  <p>&copy; 2026 Ready Kit &nbsp;|&nbsp; ABN: 71 393 811 620 &nbsp;|&nbsp; Melbourne, Victoria, Australia</p>
+  <p><a href="mailto:sujan@readykit.com.au">sujan@readykit.com.au</a> &nbsp;|&nbsp; 0430 030 309</p>
+</footer>
+
+</body>
+</html>
